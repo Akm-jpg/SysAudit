@@ -65,6 +65,3 @@ Try running as administrator.
 
 This tool is provided as is, without warranty. You are responsible for using it lawfully and only on systems you are authorized to audit.
 
-## License
-
-Add a license of your choice here (for example [MIT](https://choosealicense.com/licenses/mit/)).
